@@ -27,7 +27,7 @@ So primarily this machine has four electric  motors and two medium sized  wodden
 
 
 **REFERENCES:**-
-|https://youtu.be/FGfoy8fWTc8|
-|https://youtu.be/A7ky0_5gB0U|
-|https://youtu.be/BHdnh-56TUM|
-|https://youtu.be/xf0IXBuHnjQ|
+1. |https://youtu.be/FGfoy8fWTc8|
+1. |https://youtu.be/A7ky0_5gB0U|
+1. |https://youtu.be/BHdnh-56TUM|
+1. |https://youtu.be/xf0IXBuHnjQ|
